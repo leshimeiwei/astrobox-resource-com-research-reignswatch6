@@ -1,0 +1,34 @@
+{
+  "item": {
+    "id": "com.research.reignswatch6",
+    "restype": "quick_app",
+    "name": "王权：女王陛下",
+    "description": "经典卡牌游戏移植 完美适配手表端",
+    "preview": [
+      "media/资源 171.png",
+      "media/资源 151.png",
+      "media/资源 161.png",
+      "media/资源 191.png",
+      "media/资源 201.png"
+    ],
+    "icon": "media/资源 181.png",
+    "cover": "media/资源 211.png",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "0.4.4",
+      "file_name": "downloads/Reigns-Watch6-0.4.4-release.rpk",
+      "versionCode": 10
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
